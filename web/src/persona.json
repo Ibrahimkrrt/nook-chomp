@@ -1,0 +1,113 @@
+{
+  "id": "chomp",
+  "app": "Chomp",
+  "tagline": "Feed it a link. Get MP3 or MP4.",
+  "colors": {
+    "accent": "#ff4f9a",
+    "accent2": "#3ee0ff",
+    "accentInk": "#2b0616",
+    "glowA": "#ff3d8b",
+    "glowB": "#23c8ff",
+    "bg": "#0e0817"
+  },
+  "mascot": {
+    "name": "Chomp",
+    "aura": "#ff4f9a",
+    "eye": [
+      7,
+      4
+    ],
+    "mouth": [
+      8,
+      9
+    ],
+    "palette": {
+      "o": "#1a0f2e",
+      "B": "#ff8cbd",
+      "b": "#ff4f9a",
+      "d": "#c41f66",
+      "l": "#fff0f6",
+      "L": "#3ee0ff",
+      "w": "#2a1840",
+      "s": "#1a0f2e",
+      "e": "#ffffff",
+      "m": "#1a0f2e",
+      "t": "#ffe0ee"
+    },
+    "rows": [
+      "..oooooooooooooo..",
+      ".oBBBBBBBBBBBBBBo.",
+      ".oBLLLLLLLLLLLLdo.",
+      ".oBllwwwwwwwwlldo.",
+      ".oBllwwwwwwwwlldo.",
+      ".oBllwwwwwwwwlldo.",
+      ".oBllwwwwwwwwlldo.",
+      ".oBlllllllllllldo.",
+      ".obbbbbbbbbbbbbdo.",
+      ".obbbbbbbbbbbbbdo.",
+      ".obsbbbbbbbbbbsdo.",
+      ".oddddddddddddddo.",
+      "..oooooooooooooo..",
+      "....oo......oo....",
+      "...ooo......ooo..."
+    ]
+  },
+  "voice": {
+    "hello": [
+      "FEED ME A LINK.",
+      "Hungry. So hungry.",
+      "Got a link? I've got teeth.",
+      "Paste something tasty."
+    ],
+    "starting": [
+      "Ooh, sniffing it…",
+      "Smells like a video…",
+      "Unwrapping…"
+    ],
+    "downloading": [
+      "nom nom nom…",
+      "chewing…",
+      "munch munch…"
+    ],
+    "processing_mp3": [
+      "Digesting into MP3…"
+    ],
+    "processing_mp4": [
+      "Gluing picture + sound…"
+    ],
+    "done": [
+      "BURP. All saved!",
+      "Delicious. It's in your folder.",
+      "Tasty! Want seconds?"
+    ],
+    "error": [
+      "Bleh. That tasted wrong.",
+      "Ptooey. Couldn't eat that one."
+    ],
+    "updating": [
+      "Sharpening my teeth…"
+    ],
+    "updated": [
+      "New teeth!"
+    ],
+    "empty_link": [
+      "Empty bowl? Paste a link first."
+    ],
+    "bad_link": [
+      "That's not a link. That's air."
+    ],
+    "no_clipboard": [
+      "I can't peek at your clipboard. Long-press or Ctrl+V."
+    ],
+    "poke": [
+      "Hey! I bite.",
+      "Not food.",
+      "*chomp*",
+      "Do I look like a snack?",
+      "Tapes. I eat tapes. And links."
+    ],
+    "offline": [
+      "Zzz… the Nook is asleep. Is the PC on?"
+    ]
+  }
+}

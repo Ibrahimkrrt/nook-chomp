@@ -1,0 +1,32 @@
+/* Chomp: arcade-neon. Layout only; colour comes from the persona tokens. */
+.ch-stage { padding: var(--s-6); overflow: visible; }
+.ch-stage-row { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: var(--s-6); }
+.ch-mascot { position: relative; display: grid; place-items: center; padding: 6px 8px 10px; }
+.ch-talk { display: grid; gap: var(--s-4); min-width: 0; }
+.ch-talk .nk-speech { font-size: var(--t-lg); font-weight: 500; }
+.ch-meter { display: grid; gap: 8px; overflow: hidden; }
+.ch-meter-top { display: flex; justify-content: space-between; align-items: baseline; font-size: var(--t-xs); }
+.ch-meter-top b { font-size: var(--t-xl); color: var(--accent-text); }
+
+.ch-feed { display: grid; gap: var(--s-5); }
+.ch-link { display: grid; grid-template-columns: 1fr auto; gap: var(--s-3); }
+.ch-link .nk-btn { height: 46px; }
+.ch-options { display: grid; gap: var(--s-4); }
+
+.ch-files { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ch-files li { display: flex; align-items: center; gap: var(--s-3); padding: 10px; border-radius: var(--r-md); transition: background var(--dur-2); }
+.ch-files li:hover { background: var(--fill-1); }
+.ch-file-ico { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 12px; background: var(--accent-soft); color: var(--accent-text); }
+.ch-file-ico[data-kind="audio"] { background: color-mix(in oklab, var(--accent-2) 16%, transparent); color: var(--accent-2); }
+.ch-file-ico svg { width: 18px; height: 18px; }
+.ch-file-meta { min-width: 0; flex: 1; display: grid; }
+.ch-file-meta b { font-weight: 520; font-size: var(--t-sm); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ch-file-meta small { color: var(--text-3); font-size: var(--t-xs); font-family: var(--font-mono); }
+
+@media (max-width: 600px) {
+  .ch-stage { padding: var(--s-5); }
+  .ch-stage-row { grid-template-columns: 1fr; justify-items: center; gap: var(--s-4); }
+  .ch-talk { width: 100%; }
+  .ch-talk .nk-speech[data-tail="left"]::before { left: 50%; top: -7px; bottom: auto; transform: translateX(-50%) rotate(135deg); }
+  .ch-link .nk-btn span, .ch-link .nk-btn { padding: 0 14px; }
+}

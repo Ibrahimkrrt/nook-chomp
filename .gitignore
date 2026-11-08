@@ -1,0 +1,4 @@
+node_modules/
+web/dist/
+bin/yt-dlp
+__pycache__/

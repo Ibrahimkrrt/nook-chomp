@@ -1,0 +1,9 @@
+{
+  "id": "chomp",
+  "name": "Chomp",
+  "version": "2.0.0",
+  "engine": "^1.0.0",
+  "api": "api/routes.py",
+  "web": "web/dist",
+  "persona": "web/src/persona.json"
+}
