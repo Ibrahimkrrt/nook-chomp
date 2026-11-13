@@ -9,7 +9,7 @@
     "check": "nook-persona check src/persona.json"
   },
   "dependencies": {
-    "@nook/kit": "git+file:///home/ibrahim/dev/pixel/kit#semver:^1.4.0",
+    "@nook/kit": "git+file:///home/ibrahim/dev/pixel/kit#semver:^1.5.0",
     "motion": "^14.10.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
