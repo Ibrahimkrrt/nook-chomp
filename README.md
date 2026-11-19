@@ -2,7 +2,11 @@
 
 Feed it a link. Get MP3 or MP4.
 
-A room in the [Nook](../hub). Mascot: **Chomp**.
+A room in the Nook, a small self-hosted home for personal apps. Mascot: **Chomp**.
+
+Built on [nook-kit](https://github.com/Ibrahimkrrt/nook-kit) (design system, mascots and Python bricks).
+It runs inside the Nook hub server, which isn't published, so this repo is mainly here to read.
+Only download what you have the right to download.
 
 | I want to… | Command |
 |---|---|
